@@ -45,7 +45,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        maven: ['3.9.8', '4']
+        maven: ['3.9.8', '3.9.16', '4']
       fail-fast: false
     steps:
       - uses: actions/checkout@v7

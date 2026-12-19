@@ -68,11 +68,11 @@
     <version.commons-lang>3.20.0</version.commons-lang>
     <version.commonmark>0.28.0</version.commonmark>
     <version.junit-support>3.2</version.junit-support>
-    <version.maven>3.9.16</version.maven>
-    <version.maven-annotations>3.15.2</version.maven-annotations>
+    <version.maven>3.10.3</version.maven>
+    <version.maven-annotations>3.16.0</version.maven-annotations>
     <version.memory-fs>2.1</version.memory-fs>
 
-    <version.plugin.maven>3.15.1</version.plugin.maven>
+    <version.plugin.maven>3.16.0</version.plugin.maven>
   </properties>
 
   <dependencies>
@@ -325,10 +325,20 @@
     </profile>
 
     <profile>
+      <id>maven-3.9.16</id>
+
+      <properties>
+        <version.maven>3.9.16</version.maven>
+        <version.maven-annotations>3.15.2</version.maven-annotations>
+      </properties>
+    </profile>
+
+    <profile>
       <id>maven-4</id>
 
       <properties>
-        <version.maven>4.0.0-rc-6</version.maven>
+        <version.maven>4.0.0-rc-7</version.maven>
+        <version.maven-annotations>4.0.0-beta-3</version.maven-annotations>
       </properties>
     </profile>
   </profiles>
